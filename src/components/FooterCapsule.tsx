@@ -79,7 +79,7 @@ export const FooterCapsule = ({ onNavigate }: FooterCapsuleProps) => (
 
                 <div className="mt-8 pt-5 border-t border-[var(--border-subtle)]/40 text-center">
                     <p className="text-xs text-[var(--text-muted)] font-medium">
-                        © 2026 Antic Valley • Tüm Hakları Saklıdır.
+                        © 2026 - 2027 Antic Valley • Tüm Hakları Saklıdır.
                     </p>
                 </div>
             </div>
